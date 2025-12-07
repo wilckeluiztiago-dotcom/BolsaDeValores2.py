@@ -1,0 +1,48 @@
+ESTATÍSTICAS DOS ATIVOS DA B3
+==================================================
+
+PETR4 - Petrobras PN
+----------------------------------------
+  Média diária:      0.026986%
+  Desvio padrão:     2.131367%
+  Assimetria:        0.305715
+  Curtose:           0.575249
+  Mínimo:            -5.736312%
+  Máximo:            8.534157%
+
+VALE3 - Vale ON
+----------------------------------------
+  Média diária:      0.028799%
+  Desvio padrão:     1.826886%
+  Assimetria:        0.305715
+  Curtose:           0.575249
+  Mínimo:            -4.911170%
+  Máximo:            7.320661%
+
+ITUB4 - Itaú Unibanco PN
+----------------------------------------
+  Média diária:      0.030613%
+  Desvio padrão:     1.522405%
+  Assimetria:        0.305715
+  Curtose:           0.575249
+  Mínimo:            -4.086028%
+  Máximo:            6.107164%
+
+BBDC4 - Bradesco PN
+----------------------------------------
+  Média diária:      0.029525%
+  Desvio padrão:     1.705094%
+  Assimetria:        0.305715
+  Curtose:           0.575249
+  Mínimo:            -4.581113%
+  Máximo:            6.835262%
+
+ABEV3 - Ambev ON
+----------------------------------------
+  Média diária:      0.031702%
+  Desvio padrão:     1.339716%
+  Assimetria:        0.305715
+  Curtose:           0.575249
+  Mínimo:            -3.590943%
+  Máximo:            5.379067%
+
